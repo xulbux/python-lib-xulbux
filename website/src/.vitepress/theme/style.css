@@ -31,6 +31,7 @@
   --vp-c-brand-soft: var(--vp-c-indigo-soft);
 
   --vp-nav-bg-color: color-mix(in srgb, var(--vp-c-bg) 75%, transparent);
+  --vp-nav-backdrop-filter: blur(16px);
   --vp-local-nav-bg-color: var(--vp-nav-bg-color);
   --vp-sidebar-bg-color: var(--vp-c-bg-soft);
 
@@ -262,13 +263,6 @@ body:has(.release-card) .vp-doc > div > h2,
 }
 
 /**************************************************** HEADER, NAV & FOOTER ***************************************************/
-
-.VPNavBar:not(.home.top),
-.VPNavBar:not(.home.top) .content-body,
-.VPLocalNav {
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-}
 
 /* Crisp Search Button & Theme Switch Borders (svg-api) */
 @media (min-width: 768px) {
@@ -745,7 +739,6 @@ body:has(.release-card) .vp-doc > div > h2,
   ) !important;
   background-color: color-mix(in srgb, var(--vp-code-copy-code-bg) 50%, transparent) !important;
   backdrop-filter: blur(5px) !important;
-  -webkit-backdrop-filter: blur(5px) !important;
 }
 
 /* Code Block Keyboard Focus Ring (drawn on the outer card so `overflow: hidden` does not clip it). */
