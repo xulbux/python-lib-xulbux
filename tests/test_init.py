@@ -13,7 +13,7 @@ def test_getattr_module() -> None:
 
 def test_getattr_invalid() -> None:
     with pytest.raises(AttributeError):
-        _ = getattr(xulbux, "non_existent_attribute")  # ruff:ignore[get-attr-with-constant]
+        _ = getattr(xulbux, "non_existent_attribute")  # ruff:ignore[getattr-with-constant]
 
 
 def test_dir() -> None:
@@ -26,7 +26,7 @@ def test_getattr_direct() -> None:
     assert xulbux.console is not None
 
     with pytest.raises(AttributeError):
-        _ = getattr(xulbux, "invalid")  # ruff:ignore[get-attr-with-constant]
+        _ = getattr(xulbux, "invalid")  # ruff:ignore[getattr-with-constant]
 
 
 def test_dir_direct() -> None:
