@@ -942,8 +942,8 @@ class _DataRenderHelper:
 
         complex_types = _JSON_COMPLEX_TYPES if self.as_json else _COMPLEX_TYPES
         items = list(data.values()) if is_dict(data) else list(data)
-        complex_items = sum([1 for item in items if isinstance(item, complex_types)])  # ruff:ignore[unnecessary-comprehension-in-call]
-        complexity = sum([self.get_complexity(item) for item in items])  # ruff:ignore[unnecessary-comprehension-in-call]
+        complex_items = sum([1 for item in items if isinstance(item, complex_types)])
+        complexity = sum([self.get_complexity(item) for item in items])
 
         return complex_items > 1 and complexity > 2
 
