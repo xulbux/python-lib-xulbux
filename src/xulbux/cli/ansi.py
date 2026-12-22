@@ -128,8 +128,8 @@ def show_ansi() -> None:
         code('                   S.BG.rgb(0, 100, 255)(" rgb(0, 100, 255) ")'),
         (_st("BG.color256()      "), (S.BG.color256(69).as_text_fg() | S.BG.color256(69))(" color256(69) ")),
         code('                   S.BG.color256(69)(" color256(69) ")'),
-        (_st("link()             "), (S.hex("89F") | S.link("https://xul.is"))("xul.is")),
-        code('                   S.link("https://xul.is")("xul.is")'),
+        (_st("link()             "), (S.hex("89F") | S.link("https://xulbux.com"))("xulbux.com")),
+        code('                   S.link("https://xulbux.com")("xulbux.com")'),
         (
             _st("link() "),
             S.DIM("[folder]"),

@@ -5,11 +5,11 @@
     <br>
     Python library <code>xulbux</code>
     <br><br>
-    <a href="https://pypi.org/project/xulbux"><img src="https://svg.xul.is/badge/pypi/xulbux/v?color=indigo" /></a>
-    <a href="https://svg.xul.is/badge/pypi/xulbux/dt"><img src="https://svg.xul.is/badge/pypi/xulbux/dt?special=sparkline" /></a>
-    <a href="https://github.com/xulbux/python-lib-xulbux/blob/main/LICENSE"><img src="https://svg.xul.is/badge/License/MIT*?variant=3&color=neutral&icon=scale" /></a>
-    <a href="https://github.com/xulbux/python-lib-xulbux/commits"><img src="https://svg.xul.is/badge/gh/xulbux/python-lib-xulbux/commit?variant=3&color=neutral"/></a>
-    <a href="https://github.com/sponsors/xulbux"><img src="https://svg.xul.is/badge/Sponsor?variant=2&color=rose&icon=heart&anim=pulse"/></a>
+    <a href="https://pypi.org/project/xulbux"><img src="https://svg.nx.fo/badge/pypi/xulbux/v?color=indigo" /></a>
+    <a href="https://svg.nx.fo/badge/pypi/xulbux/dt"><img src="https://svg.nx.fo/badge/pypi/xulbux/dt?special=sparkline" /></a>
+    <a href="https://github.com/xulbux/python-lib-xulbux/blob/main/LICENSE"><img src="https://svg.nx.fo/badge/License/MIT*?variant=3&color=neutral&icon=scale" /></a>
+    <a href="https://github.com/xulbux/python-lib-xulbux/commits"><img src="https://svg.nx.fo/badge/gh/xulbux/python-lib-xulbux/commit?variant=3&color=neutral"/></a>
+    <a href="https://github.com/sponsors/xulbux"><img src="https://svg.nx.fo/badge/Sponsor?variant=2&color=rose&icon=heart&anim=pulse"/></a>
   </h1>
   <h3>A modern, high-performance Python library to simplify common tasks.</h3>
   <br><br>
@@ -29,7 +29,7 @@ It provides a clean, unified suite of utilities for typed terminal styling, colo
 <br>
 <br>
 
-## <a href="#installation"><img src="https://svg.xul.is/icon/package?size=32&stroke=2" align="left" /></a>Installation
+## <a href="#installation"><img src="https://svg.nx.fo/icon/package?size=32&stroke=2" align="left" /></a>Installation
 
 It is recommended to install the library within a [virtual environment](https://docs.python.org/3/tutorial/venv.html) to align with modern Python standards and prevent `externally-managed-environment` errors on newer operating systems.
 
@@ -47,7 +47,7 @@ pip install --upgrade xulbux
 
 <br>
 
-## <a href="#quick-start"><img src="https://svg.xul.is/icon/zap?size=32&stroke=2" align="left" /></a>Quick Start
+## <a href="#quick-start"><img src="https://svg.nx.fo/icon/zap?size=32&stroke=2" align="left" /></a>Quick Start
 
 ```python
 import xulbux as xx
@@ -64,7 +64,7 @@ For full usage guides, visit the [**Getting Started Guide**](https://xulbux.gith
 
 <br>
 
-## <a href="#contributing"><img src="https://svg.xul.is/icon/handshake?size=32&stroke=2" align="left" /></a>Contributing
+## <a href="#contributing"><img src="https://svg.nx.fo/icon/handshake?size=32&stroke=2" align="left" /></a>Contributing
 
 Contributions, bug reports, and feature ideas are welcome! See the [**Contributing Guide**](CONTRIBUTING.md) to get started.
 
@@ -74,7 +74,7 @@ Contributions, bug reports, and feature ideas are welcome! See the [**Contributi
 
 ## Enjoying this library?&numsp;Have suggestions?
 
-Please consider giving a [![star](https://svg.xul.is/icon/star?size=20&anim=shake)](https://github.com/xulbux/python-lib-xulbux) on [**GitHub**](https://github.com/xulbux/python-lib-xulbux) or opening an [**Issue**](https://github.com/xulbux/python-lib-xulbux/issues) for bugs and feature ideas.
+Please consider giving a [![star](https://svg.nx.fo/icon/star?size=20&anim=shake)](https://github.com/xulbux/python-lib-xulbux) on [**GitHub**](https://github.com/xulbux/python-lib-xulbux) or opening an [**Issue**](https://github.com/xulbux/python-lib-xulbux/issues) for bugs and feature ideas.
 
 <br>
 <br>

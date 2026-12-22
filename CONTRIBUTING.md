@@ -4,7 +4,7 @@ Thanks for contributing to the Python library [**`xulbux`**](https://xulbux.gith
 
 <br>
 
-## <a href="#table-of-contents"><img src="https://svg.xul.is/icon/list?size=32&stroke=2" align="left" /></a>Table of Contents
+## <a href="#table-of-contents"><img src="https://svg.nx.fo/icon/list?size=32&stroke=2" align="left" /></a>Table of Contents
 
 -   [Ways to Contribute](#ways-to-contribute)
 -   [Getting Started](#getting-started)
@@ -15,7 +15,7 @@ Thanks for contributing to the Python library [**`xulbux`**](https://xulbux.gith
 <br>
 <br>
 
-## <a href="#ways-to-contribute"><img src="https://svg.xul.is/icon/compass?size=32&stroke=2" align="left" /></a>Ways to Contribute
+## <a href="#ways-to-contribute"><img src="https://svg.nx.fo/icon/compass?size=32&stroke=2" align="left" /></a>Ways to Contribute
 
 -   **Bug Fixes:** Fixes across any module or CLI command paired with cross-platform regression tests (`100%` coverage).
 -   **Features & Utilities:** Clean, typed utilities, color/string/data helpers, or CLI improvements aligned with existing APIs.
@@ -27,7 +27,7 @@ Thanks for contributing to the Python library [**`xulbux`**](https://xulbux.gith
 
 <br>
 
-## <a href="#getting-started"><img src="https://svg.xul.is/icon/rocket?size=32&stroke=2" align="left" /></a>Getting Started
+## <a href="#getting-started"><img src="https://svg.nx.fo/icon/rocket?size=32&stroke=2" align="left" /></a>Getting Started
 
 -   **Python:** `>= 3.12` (`3.12` – `3.14`), plus a C compiler (MSVC Build Tools on Windows, `gcc`/`clang` on Linux/macOS) when testing full MyPyC compilation
 -   **Website (optional):** **Node.js** `>= 26` and **pnpm** `>= 11` (only needed when working on `website/`)
@@ -68,7 +68,7 @@ pnpm --dir website run check    # Format, lint, Markdown lint & type-check
 
 <br>
 
-## <a href="#project-structure"><img src="https://svg.xul.is/icon/layers?size=32&stroke=2" align="left" /></a>Project Structure
+## <a href="#project-structure"><img src="https://svg.nx.fo/icon/layers?size=32&stroke=2" align="left" /></a>Project Structure
 
 -   **`src/xulbux/`** – Library source compiled to native C extensions via **MyPyC** (`setup.py`), with public modules (`ansi`, `cli`, `color`, `console`, `data`, `fs`, `regex`, `string`, `system`) and shared internals (`base/`).
 -   **`tests/`** – Domain-split `pytest` suite (`tests/test_<module>/`) mirroring `src/xulbux/` with `100%` line and branch coverage.
@@ -76,7 +76,7 @@ pnpm --dir website run check    # Format, lint, Markdown lint & type-check
 
 <br>
 
-## <a href="#code-style--gotchas"><img src="https://svg.xul.is/icon/shield-check?size=32&stroke=2" align="left" /></a>Code Style & Gotchas
+## <a href="#code-style--gotchas"><img src="https://svg.nx.fo/icon/shield-check?size=32&stroke=2" align="left" /></a>Code Style & Gotchas
 
 -   **Strict Typing (MyPyC):** Every file in `src/xulbux/` compiles to C via MyPyC – type-hint everything strictly, avoid `Any`, and never use `# type:ignore` (`enableTypeIgnoreComments = false`; use explicit `# pyright:ignore[ruleId]`).
 -   **MyPyC Performance Idioms:** Wrap comprehensions in `[…]` instead of passing bare generators to `join()`, `sum()`, `tuple()`, `max()`, or `min()`; unroll `any()` / `all()` / `next()` into explicit `for`-loops; use `set` literals for `in` checks; and avoid `map()`, `filter()`, or `+=` string concatenation in loops.
@@ -88,7 +88,7 @@ pnpm --dir website run check    # Format, lint, Markdown lint & type-check
 
 <br>
 
-## <a href="#branching--pull-requests"><img src="https://svg.xul.is/icon/git-pull-request?size=32&stroke=2" align="left" /></a>Branching & Pull Requests
+## <a href="#branching--pull-requests"><img src="https://svg.nx.fo/icon/git-pull-request?size=32&stroke=2" align="left" /></a>Branching & Pull Requests
 
 -   **Target the Active `dev/x.y.z` Branch:** `main` tracks the latest published PyPI release and live documentation site – **never open contributor PRs against `main`**. Branch from and open your PR against the active `dev/x.y.z` branch (e.g., `dev/2.0.1`).
 -   **Changelog:** Document public API additions, changes, fixes, or breaking changes under the topmost unreleased `<Release>` block (`date=""`) in [`CHANGELOG.md`](CHANGELOG.md) (never edit already published releases).

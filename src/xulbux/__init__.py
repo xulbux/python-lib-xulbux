@@ -21,7 +21,7 @@ __status__: Final[str] = "Production/Stable"
 __url__: Final[str] = "https://xulbux.github.io/python-lib-xulbux"
 
 __author__: Final[str] = "XulbuX"
-__email__: Final[str] = "hi@xul.is"
+__email__: Final[str] = "hi@nx.fo"
 __license__: Final[str] = "MIT"
 __copyright__: Final[str] = "Copyright (c) 2024 XulbuX"
 
