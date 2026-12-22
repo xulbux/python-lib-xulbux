@@ -14,15 +14,15 @@
     "type-check": "vue-tsc --noEmit"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.12",
     "markdown-it-mathjax3": "^4.3.2",
-    "markdownlint-cli2": "^0.24.1",
-    "oxfmt": "^0.78.0",
-    "oxlint": "^1.93.0",
+    "markdownlint-cli2": "^0.24.2",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
     "typescript": "~6.0.3",
     "vitepress": "^2.0.0-alpha.21",
-    "vue": "^3.5.45",
-    "vue-tsc": "^3.3.14"
+    "vue": "^3.5.47",
+    "vue-tsc": "^3.4.1"
   },
   "devEngines": {
     "packageManager": {
