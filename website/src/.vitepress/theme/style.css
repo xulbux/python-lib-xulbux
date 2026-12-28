@@ -342,18 +342,19 @@ body:has(.release-card) .vp-doc > div > h2,
 .VPHomeHero .image-bg {
   width: 148px !important;
   height: 148px !important;
-  opacity: 0.1;
+  opacity: 0.22;
   border-radius: 0;
   user-select: none;
   pointer-events: none;
   background-size: contain;
   background-repeat: no-repeat;
   background-position: center;
-  background-image: url('/icon.png');
-  filter: blur(12px) brightness(0);
+  background-image: url('/logo-light.png');
+  filter: blur(44px);
 }
 .dark .VPHomeHero .image-bg {
-  opacity: 0.25;
+  opacity: 0.28;
+  background-image: url('/logo-dark.png');
   filter: blur(64px);
 }
 

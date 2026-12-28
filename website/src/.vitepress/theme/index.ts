@@ -1,5 +1,6 @@
 import type { Theme } from 'vitepress';
 import DefaultTheme from 'vitepress/theme';
+import { setupBrowserFavicon } from '../plugins/browserFavicon';
 import { setupCodeCopyBehavior } from '../plugins/codeCopyBehavior';
 import { setupCodeScrollButtons } from '../plugins/codeScrollButtons';
 import { setupSmoothScroll } from '../plugins/smoothScroll';
@@ -17,6 +18,7 @@ export default {
   },
   extends: DefaultTheme,
   setup() {
+    setupBrowserFavicon();
     setupSmoothScroll();
     setupCodeScrollButtons();
     setupCodeCopyBehavior();

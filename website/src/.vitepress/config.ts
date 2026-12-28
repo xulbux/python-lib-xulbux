@@ -26,7 +26,25 @@ export default defineConfig({
   cleanUrls: true,
   description: siteDescription,
   head: [
-    ['link', { href: `${base}icon.png`, rel: 'icon' }],
+    [
+      'link',
+      {
+        href: `${base}logo-light.png`,
+        media: '(prefers-color-scheme: light)',
+        rel: 'icon',
+        type: 'image/png',
+      },
+    ],
+    [
+      'link',
+      {
+        href: `${base}logo-dark.png`,
+        media: '(prefers-color-scheme: dark)',
+        rel: 'icon',
+        type: 'image/png',
+      },
+    ],
+    ['link', { href: `${base}icon.png`, rel: 'apple-touch-icon' }],
     ['meta', { content: '#ffffff', media: '(prefers-color-scheme: light)', name: 'theme-color' }],
     ['meta', { content: '#141414', media: '(prefers-color-scheme: dark)', name: 'theme-color' }],
     ['meta', { content: 'website', property: 'og:type' }],
@@ -51,7 +69,7 @@ export default defineConfig({
       message:
         'Released under the <a href="https://github.com/xulbux/python-lib-xulbux/blob/main/LICENSE" target="_blank" rel="noopener">MIT License</a>&numsp;·&numsp;Syntax highlighted with <a href="https://github.com/xulbux/vscode-theme-isolux" target="_blank" rel="noopener">Isolux</a>',
     },
-    logo: '/icon.png',
+    logo: { alt: 'Logo', dark: '/logo-dark.png', light: '/logo-light.png' },
     nav: [
       { link: '/', text: 'Home' },
       { link: sidebar[0]?.items[0]?.link || '/', text: 'Docs' },

@@ -41,13 +41,14 @@ export function syncPlugin(dirname: string) {
       const srcDir = path.resolve(dirname, '../../src');
       const pySrcDir = path.resolve(dirname, '../../../src');
       const changelogPath = path.resolve(dirname, '../../../CHANGELOG.md');
-      const iconPath = path.resolve(dirname, '../../../assets/icon.png');
+      const assetsDir = path.resolve(dirname, '../../../assets');
+      const brandAssetNames = new Set(['icon.png', 'logo-dark.png', 'logo-light.png']);
       const isoluxDistDir = path.resolve(dirname, '../../../../vscode-theme-isolux/dist');
 
       server.watcher.add(srcDir);
       server.watcher.add(pySrcDir);
       server.watcher.add(changelogPath);
-      server.watcher.add(iconPath);
+      server.watcher.add(assetsDir);
       if (fs.existsSync(isoluxDistDir)) {
         server.watcher.add(isoluxDistDir);
       }
@@ -144,11 +145,14 @@ export function syncPlugin(dirname: string) {
               filePath
             );
           }
-        } else if (filePath === iconPath) {
+        } else if (
+          path.dirname(filePath) === assetsDir &&
+          brandAssetNames.has(path.basename(filePath))
+        ) {
           if (eventName === 'change' || eventName === 'add') {
             runPythonCommand(
               ['website/build.py', '--process-file', `"${filePath}"`],
-              'Copied Icon',
+              'Copied Brand Asset',
               filePath
             );
           }

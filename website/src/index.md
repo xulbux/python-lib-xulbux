@@ -6,8 +6,9 @@ hero:
   text: 'Python Library'
   tagline: 'A modern, high-performance Python library to simplify common tasks.'
   image:
-    src: /icon.png
-    alt: XulbuX Logo
+    light: /logo-light.png
+    dark: /logo-dark.png
+    alt: Logo
   actions:
     - theme: brand
       text: Get Started

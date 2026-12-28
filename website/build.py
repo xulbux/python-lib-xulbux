@@ -166,8 +166,10 @@ ISOLUX_DARK_VARS: tuple[tuple[str, str, str], ...] = (
 )
 PATH_CHANGELOG = DIR_ROOT / "CHANGELOG.md"
 PATH_WEBSITE_CHANGELOG = DIR_WEBSITE_BUILD / "changelog.md"
-PATH_ICON = DIR_ROOT / "assets" / "icon.png"
-PATH_WEBSITE_ICON = DIR_WEBSITE_BUILD / "public" / "icon.png"
+DIR_BRAND_ASSETS = DIR_ROOT / "assets"
+DIR_WEBSITE_PUBLIC = DIR_WEBSITE_BUILD / "public"
+WEBSITE_BRAND_ASSET_NAMES: tuple[str, ...] = ("icon.png", "logo-dark.png", "logo-light.png")
+WEBSITE_BRAND_ASSET_SET: set[str] = {"icon.png", "logo-dark.png", "logo-light.png"}
 PATH_SIDEBAR_REL = Path(".vitepress") / "sidebar.json"
 PATH_SIDEBAR = DIR_WEBSITE_BUILD / PATH_SIDEBAR_REL
 PATH_API_LINKS = DIR_WEBSITE_BUILD / ".vitepress" / "api-links.json"
@@ -926,11 +928,11 @@ def _process_single_file(file_path: Path) -> None:
         )
         print(f"  generated {PATH_WEBSITE_CHANGELOG.name}")
 
-    # Handle project icon:
-    elif resolved == PATH_ICON.resolve():
-        PATH_WEBSITE_ICON.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copy2(PATH_ICON, PATH_WEBSITE_ICON)
-        print(f"  copied {PATH_WEBSITE_ICON.name}")
+    # Handle project brand icons & logos:
+    elif resolved.parent == DIR_BRAND_ASSETS.resolve() and resolved.name in WEBSITE_BRAND_ASSET_SET:
+        DIR_WEBSITE_PUBLIC.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(resolved, DIR_WEBSITE_PUBLIC / resolved.name)
+        print(f"  copied {resolved.name}")
 
     # Handle Python source file:
     elif resolved.suffix == ".py" and DIR_SRC_XULBUX in resolved.parents:
@@ -1134,6 +1136,17 @@ def _sync_isolux_themes(prefer_local: bool = False) -> None:
     print("[WARN] Could not fetch Isolux theme; falling back to built-in syntax theme.")
 
 
+def _copy_brand_assets() -> None:
+    """Copies the brand icon and dark/light logo variants from `assets/` into `DIR_WEBSITE_PUBLIC`."""
+
+    DIR_WEBSITE_PUBLIC.mkdir(parents=True, exist_ok=True)
+
+    for asset_name in WEBSITE_BRAND_ASSET_NAMES:
+        if (src_asset := DIR_BRAND_ASSETS / asset_name).exists():
+            shutil.copy2(src_asset, DIR_WEBSITE_PUBLIC / asset_name)
+            print(f"  copied {asset_name}")
+
+
 def _build_all_api_docs(prefer_local_theme: bool = False) -> None:
     """Discovers all Python modules, generates Markdown docs, and builds the sidebar structure."""
 
@@ -1159,10 +1172,7 @@ def _build_all_api_docs(prefer_local_theme: bool = False) -> None:
         )
         print(f"  generated {PATH_WEBSITE_CHANGELOG.name}")
 
-    if PATH_ICON.exists():
-        PATH_WEBSITE_ICON.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copy2(PATH_ICON, PATH_WEBSITE_ICON)
-        print(f"  copied {PATH_WEBSITE_ICON.name}")
+    _copy_brand_assets()
 
     # [2] Generate modules overview guide page and llms.txt:
     modules_md = generate_modules_overview()
