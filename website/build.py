@@ -360,7 +360,7 @@ def transform_special_docs_components(text: str) -> str:
             return match.group(0)
 
         wrapped_lines = [f'<span class="line">{line.rstrip()}</span>' for line in content_str.split("\n")]
-        content = f'<pre class="shiki vp-code" tabindex="0"><code class="term">{"<br>".join(wrapped_lines)}</code></pre>'
+        content = f'<pre class="vp-code" tabindex="0"><code class="term">{"<br>".join(wrapped_lines)}</code></pre>'
         return f"<TerminalOutput>{content}</TerminalOutput>"
 
     return RE_TERMINAL_OUTPUT.sub(terminal_output_replacer, text)

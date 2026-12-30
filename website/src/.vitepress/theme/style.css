@@ -1050,13 +1050,13 @@ body:has(.release-card) .vp-doc > div > h2,
   }
 
   .i {
-    font-style: italic;
+    font-style: italic !important;
   }
   .b {
-    font-weight: 900;
+    font-weight: 700 !important;
   }
   .u {
-    text-decoration: underline;
+    text-decoration: underline !important;
   }
   .dim {
     --term-fg: color-mix(in srgb, var(--term-base-fg) 54%, var(--dvp-c-bg-elv));
